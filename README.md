@@ -4,7 +4,7 @@
  
 **I build AI systems that are evaluated, tested and shipped — LLM agents, hybrid RAG and computer vision.**
  
-Final-year ICT Engineering Student, AI specialization @ SUP'COM · Tunis 🇹🇳
+Final-year ICT Engineering Student, AI specialization @ SUP'COM 
  
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-Rami%20Driouech-0A66C2?logo=linkedin&logoColor=white)](https://www.linkedin.com/in/rami-driouech/)
 [![Portfolio](https://img.shields.io/badge/Portfolio-rami--driouech.vercel.app-000000?logo=vercel&logoColor=white)](https://rami-driouech.vercel.app/)
