@@ -24,7 +24,7 @@ I like AI that holds up outside the notebook. My work sits where models meet pro
 - 🤖 **Agentic AI & LLMs** — multi-agent systems with LangGraph, hybrid RAG (FAISS + BM25), QLoRA fine-tuning, LLM-as-a-Judge evaluation
 - 👁️ **Computer vision** — CNN classification, U-Net segmentation, explainability (SHAP, Grad-CAM)
 - 🧪 **Engineering habits** — every project ships with metrics, tests and CI, not just a demo
-- 🎯 **Looking for** a 4–6 month end-of-studies internship (PFE) from **January 2027**, in France / Europe or Tunisia
+- 🎯 **Looking for** a 4–6 month end-of-studies internship (PFE) from **February 2027**, in France / Europe or Tunisia
  
 ## Featured projects
  
